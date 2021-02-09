@@ -1,2 +1,2 @@
 Welcome to the SearchFilter wiki!
-About.
+[About](https://github.com/umb16/SearchFilter/wiki/About)
